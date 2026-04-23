@@ -1,5 +1,14 @@
 # 💳 QR-Based Payment Generator
 
+![QR Payment](https://img.shields.io/badge/Project-QR%20Payment%20Generator-blue?style=for-the-badge&logo=qr-code)
+![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
+![Tech](https://img.shields.io/badge/Tech-HTML%20%7C%20CSS%20%7C%20JS-orange?style=for-the-badge)
+
+---
+
+
+# 💳 QR-Based Payment Generator
+
 🚀 A smart and fast **QR Code Payment Generator** that instantly creates a scannable QR code when an amount is entered — enabling seamless, contactless UPI payments. Perfect for shops, kiosks, and embedded systems projects.
 
 ---
