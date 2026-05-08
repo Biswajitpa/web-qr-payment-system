@@ -7,7 +7,6 @@
 ---
 
 
-# 💳 QR-Based Payment Generator
 
 🚀 A smart and fast **QR Code Payment Generator** that instantly creates a scannable QR code when an amount is entered — enabling seamless, contactless UPI payments. Perfect for shops, kiosks, and embedded systems projects.
 
